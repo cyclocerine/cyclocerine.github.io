@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "build:widget": "vite build --config vite.widget.config.ts",
-    "build:pages": "npm run typecheck && npm run build:widget && node scripts/prepare-pages.mjs",
+    "build:pages": "npm run typecheck && npm run build:widget && npm run build:site-css && node scripts/prepare-pages.mjs",
     "typecheck": "tsc --noEmit",
-    "build:site-css": "tailwindcss -c tailwind.site.config.cjs -i src/tailwind.css -o assets/generated/tailwind.css --minify"
+    "build:site-css": "tailwindcss -c tailwind.site.config.cjs -i src/tailwind.css -o assets/css/site.css --minify"
   },
   "dependencies": {
     "qrcode.react": "^4.2.0",
